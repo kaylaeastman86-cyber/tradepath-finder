@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-20T17:32:59.677Z",
+  "checkedAt": "2026-12-27T18:17:31.849Z",
   "schedule": "Sundays at 1:00 PM UTC via GitHub Actions, which is 9:00 AM Eastern during daylight time",
   "status": "needs-review",
   "summary": "Weekly source check completed. BLS and O*NET release pages are tracked here; deeper salary parsing should use BLS OEWS downloadable data instead of AI-generated wages.",
-  "previousCheckedAt": "2026-12-14T04:02:04.152Z",
+  "previousCheckedAt": "2026-12-20T17:32:59.677Z",
   "sources": [
     {
       "id": "bls-oews-release",
@@ -62,7 +62,7 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://www.onetcenter.org/database.html",
-      "lastModifiedHeader": "Sun, 20 Dec 2026 17:33:00 GMT",
+      "lastModifiedHeader": "Sun, 27 Dec 2026 18:17:32 GMT",
       "etag": null,
       "extracted": {
         "release": "O*NET 31.1 Database",
